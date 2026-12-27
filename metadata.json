@@ -1,0 +1,6 @@
+{
+  "name": "Study Library",
+  "description": "Personal cloud-based college document library powered by Google Drive for uploading, organizing, previewing, and managing academic PDFs, slides, documents, and notes across laptop and mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
