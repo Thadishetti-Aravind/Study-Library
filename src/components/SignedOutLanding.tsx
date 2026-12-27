@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Eye, FolderTree, Globe, Loader2, ShieldCheck, X } from 'lucide-react';
 import { BrandMark } from './BrandMark';
 import { SetupGuidesSection } from './SetupGuidesSection';
+import studyDeskImg from '../assets/images/study_library_desk_1798363162084.jpg';
 
 interface SignedOutLandingProps {
   onSignIn: () => void;
@@ -140,7 +141,7 @@ export function SignedOutLanding({
           <div className="lg:col-span-6">
             <div className="relative h-full min-h-[300px] overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-br from-blue-50 via-white to-slate-100">
               <img
-                src="/src/assets/images/study_library_desk_1798363162084.jpg"
+                src={studyDeskImg}
                 alt="Clean minimalist student desk with pale blue binders and laptop in morning sunlight"
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover"

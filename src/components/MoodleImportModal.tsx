@@ -89,6 +89,14 @@ export function MoodleImportModal({
       });
 
       if (!proxyRes.ok) {
+        if (proxyRes.status === 404 || proxyRes.status === 405) {
+          setRequiresManualLogin(true);
+          setErrorMsg(
+            'Direct URL fetching requires the backend server, which is not available on static hosts like GitHub Pages. Please download the file from Moodle and upload it manually to save it permanently to Google Drive.'
+          );
+          setPhase('error');
+          return;
+        }
         let payload: { error?: string; code?: string } = {};
         try {
           payload = await proxyRes.json();
